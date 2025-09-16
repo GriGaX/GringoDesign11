@@ -1,0 +1,1 @@
+export default function Footer(){return(<footer className="border-t border-gray-100 mt-20"><div className="container-max py-8 flex flex-col md:flex-row items-center justify-between"><div>© {new Date().getFullYear()} Gringo Design</div><div className="space-x-4 mt-4 md:mt-0"><a href="#">Instagram</a><a href="#">Behance</a><a href="#">Dribbble</a></div></div></footer>) }
